@@ -1,0 +1,12 @@
+/* Remove the @import line */
+html {
+  font-size: 62.5%;
+}
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+body {
+  font-family: var(--font-inter); /* ✅ use the font variable */
+}
